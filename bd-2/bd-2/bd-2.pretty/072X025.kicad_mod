@@ -1,0 +1,138 @@
+(footprint "072X025"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "7.2mm x 2.5mm\n\nWIMA MKS2, MKP2")
+	(property "Reference" "REF**"
+		(at -1.828 0.523 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "777d6e6b-d794-491b-bb35-32b5b8e5bd0e")
+		(effects
+			(font
+				(size 0.89408 0.89408)
+				(thickness 0.12192)
+			)
+			(justify left bottom)
+		)
+	)
+	(property "Value" "072X025"
+		(at -2.228 3.032 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "3afc92d3-cee7-43ec-a2ea-4a07af1d8431")
+		(effects
+			(font
+				(size 0.89408 0.89408)
+				(thickness 0.12192)
+			)
+			(justify left bottom)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "9822ad25-3f38-45f8-89f9-8b86022d22dc")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "29f12cc9-9bd1-4018-85da-f4ac8753c99b")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_line
+		(start -3.583 -1.24)
+		(end 3.583 -1.24)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "c9bf45b0-1184-4710-863c-4021fd52eeb3")
+	)
+	(fp_line
+		(start -3.583 1.24)
+		(end -3.583 -1.24)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "134493f9-31d9-486e-899d-21782776b057")
+	)
+	(fp_line
+		(start 3.583 -1.24)
+		(end 3.583 1.24)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "c49bca9b-a92f-4f23-8567-b3d349a01010")
+	)
+	(fp_line
+		(start 3.583 1.24)
+		(end -3.583 1.24)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "2dccc8c2-01f4-49a9-a638-882cdf080e8a")
+	)
+	(fp_line
+		(start -2.54 0)
+		(end -2.5654 0)
+		(stroke
+			(width 0.6096)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "c4f3d71b-15cb-42f2-aa2f-96a6bf3dbded")
+	)
+	(fp_line
+		(start 2.54 0)
+		(end 2.5654 0)
+		(stroke
+			(width 0.6096)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "465e0e93-572c-4029-970c-3b5c8b66f637")
+	)
+	(pad "1" thru_hole circle
+		(at -2.54 0)
+		(size 1.9192 1.9192)
+		(drill 0.7)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.1016)
+		(thermal_bridge_angle 0)
+		(uuid "d6518c78-3e40-45d0-aae7-b00dfcebba01")
+	)
+	(pad "2" thru_hole circle
+		(at 2.54 0)
+		(size 1.9192 1.9192)
+		(drill 0.7)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.1016)
+		(thermal_bridge_angle 0)
+		(uuid "a4a34bad-cadc-47d3-ba48-2c882784ee06")
+	)
+	(embedded_fonts no)
+)

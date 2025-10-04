@@ -1,0 +1,120 @@
+(footprint "0601"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "RESISTOR\n\nvertical position\nformat: 0.1\" (perfboard)\nspacing: 1 hole\n\nThis length resistor applies to 1/4 watt metal film.")
+	(property "Reference" "REF**"
+		(at -0.6096 -0.6604 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "5d139161-a6c9-43a5-911d-0ef293c0ce8b")
+		(effects
+			(font
+				(size 0.89408 0.89408)
+				(thickness 0.12192)
+			)
+			(justify left bottom)
+		)
+	)
+	(property "Value" "0601"
+		(at -1.3716 1.5494 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "e353c446-30fb-482a-a7f9-2893537a93ba")
+		(effects
+			(font
+				(size 0.89408 0.89408)
+				(thickness 0.12192)
+			)
+			(justify left bottom)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "db8ffbc5-4d0d-4704-94be-1d49867f7889")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "0804a6f9-c9e2-48d4-a547-ed6ef051d5fb")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_line
+		(start -0.127 0)
+		(end 0.127 0)
+		(stroke
+			(width 0.6096)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "b9b70984-1901-4d5d-85bf-c67e2c626e91")
+	)
+	(fp_line
+		(start -1.27 0)
+		(end 1.27 0)
+		(stroke
+			(width 0.6096)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "6639039f-6024-4d02-a255-365b64460ae0")
+	)
+	(fp_circle
+		(center -1.27 0)
+		(end -0.635 0)
+		(stroke
+			(width 0.0508)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "1566a048-3c65-47da-bc9e-97627fae00d7")
+	)
+	(fp_circle
+		(center -1.27 0)
+		(end -0.381 0)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "80d6c6d7-0e7d-4da9-9e84-be9441403d1b")
+	)
+	(pad "1" thru_hole circle
+		(at -1.27 0)
+		(size 1.9192 1.9192)
+		(drill 0.7)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.1016)
+		(thermal_bridge_angle 0)
+		(uuid "4f49671e-575c-49cd-9cf2-dd3fd78bf128")
+	)
+	(pad "2" thru_hole circle
+		(at 1.27 0)
+		(size 1.9192 1.9192)
+		(drill 0.7)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.1016)
+		(thermal_bridge_angle 0)
+		(uuid "17ba4ed8-6941-47b7-98e7-c6d9026742e1")
+	)
+	(embedded_fonts no)
+)
